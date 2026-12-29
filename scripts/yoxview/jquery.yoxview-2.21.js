@@ -31,7 +31,7 @@
         return this;
     };
     
-    $(Yox.getTopWindow()).unload(function(){
+    $(Yox.getTopWindow()).on("unload", function(){
         if ($.yoxview)
         {
             $.yoxview.unload();
@@ -1585,7 +1585,7 @@
         
 	    // Cache stuff:
     	
-        $(cacheImg).load(function()
+        $(cacheImg).on("load", function()
         {
             $.extend(images[cacheVars.currentCacheImg].media, {
                 width: this.width,
@@ -1594,7 +1594,7 @@
             });
             advanceCache();
         })
-        .error(function(){
+        .on("error", function(){
             advanceCache();
 	    });
     	
@@ -2115,7 +2115,7 @@
             }
             
 	    }
-        $(tempImg).load(function()
+        $(tempImg).on("load", function()
         {
 		    if (this.width == 0)
 		    {
@@ -2127,7 +2127,7 @@
                 height: this.height
             }));
         })
-        .error(function(){
+        .on("error", function(){
             displayError("Image not found:<br /><span class='errorUrl'>" + this.src + "</span>");
         });
 
