@@ -520,3 +520,8 @@ a:focus > .badge-primary {
 	border-color: #c95502;
 	color: #fff;
 }
+
+/* Avoid long links (e.g., DOIs) overflowing in small screens */
+#divMain li a {
+	overflow-wrap: anywhere;
+}
