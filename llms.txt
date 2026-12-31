@@ -10,7 +10,7 @@ This website (https://bonigarcia.dev/) serves as the personal portal and academi
 - [Resume and Experience](https://bonigarcia.dev/resume.html): Detailed curriculum vitae, including education (PhD, MS, BS from UPM), academic positions (UC3M), industry roles (Sauce Labs), technical skills, and awards.
 - [Software Projects](https://bonigarcia.dev/software.html): Catalog of open-source tools, libraries, browser extensions, AI utilities, and book/teaching code repositories.
 - [Learning Resources for Developers](https://bonigarcia.dev/learning-resources.html): Open courseware, downloadable lecture slides (PDF), and guides across mobile development, systems architecture, NLP, web engineering, and networking.
-- [Research Projects](https://bonigarcia.dev/research.html): National and international R&D projects across research groups (GAST/UC3M, CodeURJC, GSyC, TSIC, STRAST), including GENIELearn, ARTIFACTS, and H2O Learn.
+- [Research](https://bonigarcia.dev/research.html): Research lines (end-to-end test automation and AI-assisted software engineering), R&D contracts as Principal Investigator (Sauce Labs and Software Freedom Conservancy), and national and international R&D projects across research groups (GAST/UC3M, CodeURJC, GSyC, TSIC, STRAST), including GENIELearn, ARTIFACTS, and H2O Learn.
 - [Publications and Dissemination Activities](https://bonigarcia.dev/publications.html): Complete record of JCR journal articles, books, book chapters, conference papers, invited talks, and conference presentation slides.
 - [Academic Courses](https://bonigarcia.dev/teaching.html): University teaching record, courses taught (Mobile Applications, Systems Architecture, Network Programming), and thesis advising.
 
@@ -44,7 +44,7 @@ This website (https://bonigarcia.dev/) serves as the personal portal and academi
 ## Optional
 
 - [GitHub Profile](https://github.com/bonigarcia): Complete collection of open-source repositories and contributions.
-- [Google Scholar Profile](https://scholar.google.es/citations?user=-CSo4-UAAAAJ): Citation metrics, h-index, and academic paper references.
+- [Google Scholar Profile](https://scholar.google.com/citations?user=-CSo4-UAAAAJ): Citation metrics, h-index, and academic paper references.
 - [ORCID Profile](https://orcid.org/0000-0003-1808-8410): Researcher identifier 0000-0003-1808-8410.
 - [LinkedIn Profile](https://www.linkedin.com/in/bonigg/): Professional background, experience timeline, and recommendations.
 - [UC3M Faculty Directory](http://www.it.uc3m.es/bogarcia/index.html): Official academic profile at Telematic Engineering Department, Universidad Carlos III de Madrid.
