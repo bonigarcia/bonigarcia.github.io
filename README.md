@@ -1,3 +1,6 @@
+[![Build Status](https://github.com/bonigarcia/bonigarcia.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/bonigarcia/bonigarcia.github.io/actions/workflows/pages/pages-build-deployment)
+[![X](https://img.shields.io/badge/follow-@boni__gg-black?logo=x)](https://x.com/boni_gg)
+
 Boni García
 ===========
 
